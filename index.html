@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyTracker Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="main-header">
+            <h1 class="app-title">StudyTracker Pro</h1>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search topics..." class="search-input">
+            </div>
+        </header>
+
+        <div class="counters-section">
+            <div class="counter-card">
+                <div class="counter-label">Total Questions</div>
+                <div class="counter-value" id="totalQuestions">0</div>
+            </div>
+            <div class="counter-card physics">
+                <div class="counter-label">Physics</div>
+                <div class="counter-value" id="physicsQuestions">0</div>
+            </div>
+            <div class="counter-card chemistry">
+                <div class="counter-label">Chemistry</div>
+                <div class="counter-value" id="chemistryQuestions">0</div>
+            </div>
+            <div class="counter-card mathematics">
+                <div class="counter-label">Mathematics</div>
+                <div class="counter-value" id="mathematicsQuestions">0</div>
+            </div>
+        </div>
+
+        <main class="main-content">
+            <div id="subjectsContainer" class="subjects-container">
+                <!-- Subjects will be dynamically generated here -->
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <button id="exportBtn" class="btn btn-secondary">Export Backup</button>
+            <button id="importBtn" class="btn btn-secondary">Import Backup</button>
+            <input type="file" id="importFile" accept=".json" style="display: none;">
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
